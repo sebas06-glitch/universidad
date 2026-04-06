@@ -1,0 +1,4 @@
+C:\estructura de datos\pila\pila\obj\Debug\net8.0\pila.GeneratedMSBuildEditorConfig.editorconfig
+C:\estructura de datos\pila\pila\obj\Debug\net8.0\pila.AssemblyInfoInputs.cache
+C:\estructura de datos\pila\pila\obj\Debug\net8.0\pila.AssemblyInfo.cs
+C:\estructura de datos\pila\pila\obj\Debug\net8.0\pila.csproj.CoreCompileInputs.cache

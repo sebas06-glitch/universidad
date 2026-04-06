@@ -1,0 +1,14 @@
+C:\estructura de datos\ejemplo6\ejemplo6\bin\Debug\net8.0\ejemplo6.exe
+C:\estructura de datos\ejemplo6\ejemplo6\bin\Debug\net8.0\ejemplo6.deps.json
+C:\estructura de datos\ejemplo6\ejemplo6\bin\Debug\net8.0\ejemplo6.runtimeconfig.json
+C:\estructura de datos\ejemplo6\ejemplo6\bin\Debug\net8.0\ejemplo6.dll
+C:\estructura de datos\ejemplo6\ejemplo6\bin\Debug\net8.0\ejemplo6.pdb
+C:\estructura de datos\ejemplo6\ejemplo6\obj\Debug\net8.0\ejemplo6.GeneratedMSBuildEditorConfig.editorconfig
+C:\estructura de datos\ejemplo6\ejemplo6\obj\Debug\net8.0\ejemplo6.AssemblyInfoInputs.cache
+C:\estructura de datos\ejemplo6\ejemplo6\obj\Debug\net8.0\ejemplo6.AssemblyInfo.cs
+C:\estructura de datos\ejemplo6\ejemplo6\obj\Debug\net8.0\ejemplo6.csproj.CoreCompileInputs.cache
+C:\estructura de datos\ejemplo6\ejemplo6\obj\Debug\net8.0\ejemplo6.dll
+C:\estructura de datos\ejemplo6\ejemplo6\obj\Debug\net8.0\refint\ejemplo6.dll
+C:\estructura de datos\ejemplo6\ejemplo6\obj\Debug\net8.0\ejemplo6.pdb
+C:\estructura de datos\ejemplo6\ejemplo6\obj\Debug\net8.0\ejemplo6.genruntimeconfig.cache
+C:\estructura de datos\ejemplo6\ejemplo6\obj\Debug\net8.0\ref\ejemplo6.dll

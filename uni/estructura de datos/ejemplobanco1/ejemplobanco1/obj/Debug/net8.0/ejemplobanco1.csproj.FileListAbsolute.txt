@@ -1,0 +1,14 @@
+C:\estructura de datos\ejemplobanco1\ejemplobanco1\obj\Debug\net8.0\ejemplobanco1.GeneratedMSBuildEditorConfig.editorconfig
+C:\estructura de datos\ejemplobanco1\ejemplobanco1\obj\Debug\net8.0\ejemplobanco1.AssemblyInfoInputs.cache
+C:\estructura de datos\ejemplobanco1\ejemplobanco1\obj\Debug\net8.0\ejemplobanco1.AssemblyInfo.cs
+C:\estructura de datos\ejemplobanco1\ejemplobanco1\obj\Debug\net8.0\ejemplobanco1.csproj.CoreCompileInputs.cache
+C:\estructura de datos\ejemplobanco1\ejemplobanco1\bin\Debug\net8.0\ejemplobanco1.exe
+C:\estructura de datos\ejemplobanco1\ejemplobanco1\bin\Debug\net8.0\ejemplobanco1.deps.json
+C:\estructura de datos\ejemplobanco1\ejemplobanco1\bin\Debug\net8.0\ejemplobanco1.runtimeconfig.json
+C:\estructura de datos\ejemplobanco1\ejemplobanco1\bin\Debug\net8.0\ejemplobanco1.dll
+C:\estructura de datos\ejemplobanco1\ejemplobanco1\bin\Debug\net8.0\ejemplobanco1.pdb
+C:\estructura de datos\ejemplobanco1\ejemplobanco1\obj\Debug\net8.0\ejemplobanco1.dll
+C:\estructura de datos\ejemplobanco1\ejemplobanco1\obj\Debug\net8.0\refint\ejemplobanco1.dll
+C:\estructura de datos\ejemplobanco1\ejemplobanco1\obj\Debug\net8.0\ejemplobanco1.pdb
+C:\estructura de datos\ejemplobanco1\ejemplobanco1\obj\Debug\net8.0\ejemplobanco1.genruntimeconfig.cache
+C:\estructura de datos\ejemplobanco1\ejemplobanco1\obj\Debug\net8.0\ref\ejemplobanco1.dll

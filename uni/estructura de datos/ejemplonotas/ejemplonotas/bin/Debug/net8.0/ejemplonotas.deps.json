@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "ejemplonotas/1.0.0": {
+        "runtime": {
+          "ejemplonotas.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ejemplonotas/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

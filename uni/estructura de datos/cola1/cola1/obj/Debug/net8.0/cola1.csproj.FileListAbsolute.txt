@@ -1,0 +1,4 @@
+C:\estructura de datos\cola1\cola1\obj\Debug\net8.0\cola1.GeneratedMSBuildEditorConfig.editorconfig
+C:\estructura de datos\cola1\cola1\obj\Debug\net8.0\cola1.AssemblyInfoInputs.cache
+C:\estructura de datos\cola1\cola1\obj\Debug\net8.0\cola1.AssemblyInfo.cs
+C:\estructura de datos\cola1\cola1\obj\Debug\net8.0\cola1.csproj.CoreCompileInputs.cache

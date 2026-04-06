@@ -1,0 +1,4 @@
+C:\estructura de datos\banco\banco\obj\Debug\net8.0\banco.GeneratedMSBuildEditorConfig.editorconfig
+C:\estructura de datos\banco\banco\obj\Debug\net8.0\banco.AssemblyInfoInputs.cache
+C:\estructura de datos\banco\banco\obj\Debug\net8.0\banco.AssemblyInfo.cs
+C:\estructura de datos\banco\banco\obj\Debug\net8.0\banco.csproj.CoreCompileInputs.cache

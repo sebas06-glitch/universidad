@@ -1,0 +1,14 @@
+C:\estructura de datos\triqui\triqui\bin\Debug\net8.0\triqui.exe
+C:\estructura de datos\triqui\triqui\bin\Debug\net8.0\triqui.deps.json
+C:\estructura de datos\triqui\triqui\bin\Debug\net8.0\triqui.runtimeconfig.json
+C:\estructura de datos\triqui\triqui\bin\Debug\net8.0\triqui.dll
+C:\estructura de datos\triqui\triqui\bin\Debug\net8.0\triqui.pdb
+C:\estructura de datos\triqui\triqui\obj\Debug\net8.0\triqui.GeneratedMSBuildEditorConfig.editorconfig
+C:\estructura de datos\triqui\triqui\obj\Debug\net8.0\triqui.AssemblyInfoInputs.cache
+C:\estructura de datos\triqui\triqui\obj\Debug\net8.0\triqui.AssemblyInfo.cs
+C:\estructura de datos\triqui\triqui\obj\Debug\net8.0\triqui.csproj.CoreCompileInputs.cache
+C:\estructura de datos\triqui\triqui\obj\Debug\net8.0\triqui.dll
+C:\estructura de datos\triqui\triqui\obj\Debug\net8.0\refint\triqui.dll
+C:\estructura de datos\triqui\triqui\obj\Debug\net8.0\triqui.pdb
+C:\estructura de datos\triqui\triqui\obj\Debug\net8.0\triqui.genruntimeconfig.cache
+C:\estructura de datos\triqui\triqui\obj\Debug\net8.0\ref\triqui.dll

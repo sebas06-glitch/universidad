@@ -1,0 +1,14 @@
+C:\estructura de datos\parcial1\parcial1\bin\Debug\net8.0\parcial1.exe
+C:\estructura de datos\parcial1\parcial1\bin\Debug\net8.0\parcial1.deps.json
+C:\estructura de datos\parcial1\parcial1\bin\Debug\net8.0\parcial1.runtimeconfig.json
+C:\estructura de datos\parcial1\parcial1\bin\Debug\net8.0\parcial1.dll
+C:\estructura de datos\parcial1\parcial1\bin\Debug\net8.0\parcial1.pdb
+C:\estructura de datos\parcial1\parcial1\obj\Debug\net8.0\parcial1.GeneratedMSBuildEditorConfig.editorconfig
+C:\estructura de datos\parcial1\parcial1\obj\Debug\net8.0\parcial1.AssemblyInfoInputs.cache
+C:\estructura de datos\parcial1\parcial1\obj\Debug\net8.0\parcial1.AssemblyInfo.cs
+C:\estructura de datos\parcial1\parcial1\obj\Debug\net8.0\parcial1.csproj.CoreCompileInputs.cache
+C:\estructura de datos\parcial1\parcial1\obj\Debug\net8.0\parcial1.dll
+C:\estructura de datos\parcial1\parcial1\obj\Debug\net8.0\refint\parcial1.dll
+C:\estructura de datos\parcial1\parcial1\obj\Debug\net8.0\parcial1.pdb
+C:\estructura de datos\parcial1\parcial1\obj\Debug\net8.0\parcial1.genruntimeconfig.cache
+C:\estructura de datos\parcial1\parcial1\obj\Debug\net8.0\ref\parcial1.dll

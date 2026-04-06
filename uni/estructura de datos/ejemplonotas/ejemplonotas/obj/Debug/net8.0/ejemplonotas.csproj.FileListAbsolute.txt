@@ -1,0 +1,14 @@
+C:\estructura de datos\ejemplonotas\ejemplonotas\bin\Debug\net8.0\ejemplonotas.exe
+C:\estructura de datos\ejemplonotas\ejemplonotas\bin\Debug\net8.0\ejemplonotas.deps.json
+C:\estructura de datos\ejemplonotas\ejemplonotas\bin\Debug\net8.0\ejemplonotas.runtimeconfig.json
+C:\estructura de datos\ejemplonotas\ejemplonotas\bin\Debug\net8.0\ejemplonotas.dll
+C:\estructura de datos\ejemplonotas\ejemplonotas\bin\Debug\net8.0\ejemplonotas.pdb
+C:\estructura de datos\ejemplonotas\ejemplonotas\obj\Debug\net8.0\ejemplonotas.GeneratedMSBuildEditorConfig.editorconfig
+C:\estructura de datos\ejemplonotas\ejemplonotas\obj\Debug\net8.0\ejemplonotas.AssemblyInfoInputs.cache
+C:\estructura de datos\ejemplonotas\ejemplonotas\obj\Debug\net8.0\ejemplonotas.AssemblyInfo.cs
+C:\estructura de datos\ejemplonotas\ejemplonotas\obj\Debug\net8.0\ejemplonotas.csproj.CoreCompileInputs.cache
+C:\estructura de datos\ejemplonotas\ejemplonotas\obj\Debug\net8.0\ejemplonotas.dll
+C:\estructura de datos\ejemplonotas\ejemplonotas\obj\Debug\net8.0\refint\ejemplonotas.dll
+C:\estructura de datos\ejemplonotas\ejemplonotas\obj\Debug\net8.0\ejemplonotas.pdb
+C:\estructura de datos\ejemplonotas\ejemplonotas\obj\Debug\net8.0\ejemplonotas.genruntimeconfig.cache
+C:\estructura de datos\ejemplonotas\ejemplonotas\obj\Debug\net8.0\ref\ejemplonotas.dll
